@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+</head>
+   <style>
+
+body {
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+padding: 30px;
+animation: fadeInPage 0.8s ease-out forwards;
+}
+
+@keyframes fadeInPage {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.left {
+background-image: url(csr\ building2.png);
+background-size: 100% 150%;
+background-position: center;
+background-repeat: no-repeat;
+gap: 15px;
+padding: 20px;
+background-color: #ccdeff;
+border-radius: 12px;
+}
+
+.bar {
+display: flex;
+background-color: #b9436a;
+justify-content: space-between;
+gap: 15px;
+flex-wrap: wrap;
+padding: 20px;
+border-radius: 12px;
+}
+
+.menu-item {
+position: relative;
+}
+
+.bar a {
+position: relative;
+display: block;
+color: white;
+font-size: 15px;
+padding: 15px 20px;
+text-decoration: none;
+border-radius: 6px;
+transition: 0.3s ease;
+}
+
+.bar a::after {
+content: '';
+position: absolute;
+left: 0;
+bottom: -6px;
+width: 100%;
+height: 3px;
+background: #ffffff;
+border-radius: 40px;
+transform: scaleX(0);
+transform-origin: right;
+transition: transform .3s;
+}
+
+
+.bar a:hover::after {
+transform-origin: left;
+transform: scaleX(1);
+}
+
+iframe {
+display: flex; 
+justify-content: flex-end;
+float: right; 
+margin-left: 20px;
+}
+
+b {
+    color: white;
+    margin-left: 25px;
+    font-size: 25px;
+}
+
+.logo {
+      margin-left: 75px;
+      display: flex;
+}
+
+.intro {
+    display: inline-block;
+    background-color: #ffafca;
+    color: #b9436a;
+    border: 2px solid #b9436a;
+    border-radius: 50px;
+    padding: 8px 32px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 130px;
+    margin-bottom: 18px;
+}
+
+.gallery {
+    width: 300px;
+    height: 250px;
+    margin: 20px;
+    position: relative;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.5);
+    object-fit: cover;
+}
+
+h1 {
+    color: #ffffff;
+}
+
+h2 {
+    color: #ffffff;
+}
+
+form {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: italic;
+    color: #b9436a;
+ }
+        
+label {
+    font-weight: bold;
+}
+
+.container {
+    margin: 40px auto;
+    padding: 40px;
+    justify-content: center; 
+    align-items: center;
+    background-color: #ffafca;
+}
+
+.textbox {
+    width: 600px;
+    height: 120px;
+    padding: 12px;
+    border-radius: 6px;
+    resize: vertical;
+}
+
+.credits {
+    text-align: center;
+    color: #b9436a;
+}
+
+</style>
+<body>
+
+<div class="main">
+    <div class="left">
+        <nav class="bar">
+    <img src="csr.png" align-items="left" width="50px" height="50px">
+
+
+<div class="menu-item">
+<a href="index.html">Home</a>
+</div>
+
+<div class="menu-item">
+<a href="ABOUT.html">About</a>
+</div>
+
+<div class="menu-item">
+<a href="MEMBERS.html">Members</a>
+</div>
+
+<div class="menu-item">
+<a href="PHOTO GALLERY.html">Photo Gallery</a>
+</div>
+
+<div class="menu-item">
+<a href="ACTIVITIES.html">Activities</a>
+</div>
+
+<div class="menu-item">
+<a href="FORM.html">Contact Us</a>
+</div>
+
+</nav>
+
+<br>
+
+    <div class="container">
+    <form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="388deb04-eef4-4abb-9765-2a819b60a2e7">
+    <label for="fullname"> Full Name: </label>
+    <input type="text" id="fullname" placeholder="Enter your name" required>
+
+    <br><br>
+
+    <label for="email"> Email: </label>
+    <input type="email" id="email" placeholder="user@domain" required>
+
+    <br><br>
+
+    <div class="form-group1">
+    <label for="radio"> Gender </label>
+    <br><br>
+    <input type="radio" name="gender"> Male </input>
+    <br><br>
+    <input type="radio" name="gender"> Female </input>
+    </div>
+
+    <br><br>
+
+    <label for="textbox">Enter text: </label>
+    <br><br>
+    <textarea class="textbox" placeholder="Type comments here"></textarea>
+
+    <br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Clear</button>
+
+</div>
+</form>
+
+    </div>
+
+
+<br>
+
+        <div class="credits">
+        <br> Web Developers
+        <br> Avellanosa, Cassandra Jermaine
+        <br> Marquez, Luciela Felise
+        <br> Gr. 9 - SA
+         </div>
+
+
+</body>
+</html>
